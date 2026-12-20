@@ -1,0 +1,6 @@
+a="cpmputer"
+print(a)
+print(a[0])
+print(a[-1])
+print(a[7])
+print(id(a))
